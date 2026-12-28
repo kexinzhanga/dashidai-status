@@ -82,4 +82,48 @@ dialog::backdrop{background:rgba(5,8,16,.68);backdrop-filter:blur(3px)}
 .compact .stepper,.compact .wide{margin-top:10px}
 .compact #close{top:5px;right:5px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+#active[hidden],#castBy[hidden]{display:none}
+#target{flex-shrink:0}
+.who .create{padding:4px 9px;line-height:1.4;border-radius:7px;background:#214343;border:1px solid #427770;color:#9ff1dd;font-size:12px}
+.create:hover{background:#2d5753}
+#counters{max-height:min(174px,29vh);overflow-y:auto;margin-top:7px;display:grid;gap:5px;overscroll-behavior:contain}
+.counter{--accent:var(--gold);display:grid;grid-template-columns:minmax(0,1fr) auto auto auto;align-items:center;gap:6px;padding:6px 7px;background:#111a29;border:1px solid #333b49;border-radius:9px}
+.counter.mint{--accent:var(--teal)}
+.cLabel{gap:8px;justify-content:flex-start;min-width:0;text-align:left}
+.cLabel span{min-width:0}
+.cLabel strong,.cLabel small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cLabel strong{font-size:13px;font-weight:550}
+.cLabel small{font-size:10px}
+.counter b{text-align:center;color:var(--accent);font-variant-numeric:tabular-nums;font-size:12px;min-width:45px}
+.delta{background:#243246;border:1px solid #384558;width:29px;height:29px;border-radius:7px;color:var(--accent);font-size:18px}
+.delta:hover{background:#354051}
+#effectForm{margin-top:15px;display:grid;gap:14px}
+.counterFields{display:grid;grid-template-columns:minmax(0,1fr) 78px;gap:10px}
+#effectForm label{display:block;color:#c3cce0;font-size:12px}
+#effectForm input,#effectForm select{display:block;margin-top:5px;border-radius:8px;width:100%;height:37px;font-size:14px;background:#0e1522;padding-inline:9px;border:1px solid #394357;color:#fff}
+#effectForm input:focus{border-color:var(--teal)}
+.mode,.symbols,.formButtons{display:grid;gap:5px}
+.mode{grid-template-columns:repeat(4,minmax(0,1fr));padding:3px;border-radius:8px;background:#101827}
+.mode button{min-height:32px;color:#b5bece;font-size:12px;border-radius:6px}
+.mode button[aria-pressed=true]{color:#ffe6ae;background:#403336;box-shadow:inset 0 0 0 1px #9b7a50}
+.symbols{grid-template-columns:repeat(5,1fr);gap:6px}
+.symbols button{background:#111826;min-height:37px;border-radius:8px;border:1px solid #323f53}
+.symbols button[aria-pressed=true]{background:#2d4147;border-color:#7bd5bf}
+.formButtons{display:flex;gap:10px}
+.formButtons .wide{margin:0;flex:1}
+.formButtons .remove{max-width:85px}
+.formError{color:#ffb9b1;font-size:12px}
+.formError:empty{display:none}
+#close{font-size:24px}
+.compact #counters{max-height:96px}
+.compact .counter{padding:4px;gap:4px}
+.compact .cLabel strong{font-size:12px}
+.compact .delta{width:25px;height:25px}
+.compact #effectForm{margin-top:8px;gap:8px}
+.compact #effectForm input,.compact #effectForm select,.compact .symbols button,.compact .mode button,.compact .formButtons button{min-height:27px;height:29px}
+.compact .mode button,.compact #effectForm label{font-size:11px}
+.compact .counterFields{grid-template-columns:minmax(0,1fr) 60px}
+.compact .who .create{font-size:11px;height:24px}
+[aria-busy] [data-effect]{pointer-events:none}
+@media(max-width:310px){.mode button{font-size:11px}.counter{gap:3px}.delta{width:25px}.cLabel{gap:4px}}
 
