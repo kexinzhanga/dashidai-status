@@ -126,6 +126,13 @@ dialog::backdrop{background:rgba(5,8,16,.68);backdrop-filter:blur(3px)}
 .compact .counterFields{grid-template-columns:minmax(0,1fr) 60px}
 .compact .who .create{font-size:11px;height:24px}
 [aria-busy] [data-effect]{pointer-events:none}
+.radiance{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin:5px 0}
+.radiance button{font-size:12px;min-height:29px;padding:4px 1px;line-height:1.35}
+.radiance button[aria-pressed=true]{border-color:currentColor;box-shadow:inset 0 0 12px #efce8624}
+.radiance button[data-focus=weak]{color:#8dcaff}
+.radiance button[data-focus=strong]{color:#ffdb78}
+.radiance button[data-focus=weak][aria-pressed=true]{color:#d2f3ff;background:linear-gradient(90deg,#102952,#245397,#102952)!important;box-shadow:inset 0 0 12px #339dff66;outline:1px solid #559ff6}
+.radiance button[data-focus=strong][aria-pressed=true]{color:#fff3be;background:linear-gradient(90deg,#47300d,#945411,#47300d)!important;box-shadow:inset 0 0 12px #ffc64a66;outline:1px solid #ffd461}
 @media(max-width:310px){.mode button{font-size:11px}.counter{gap:3px}.delta{width:25px}.cLabel{gap:4px}}
 
 

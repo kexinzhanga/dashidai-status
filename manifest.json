@@ -1,8 +1,8 @@
 {
   "name": "大时代状态",
-  "version": "0.3.2",
+  "version": "0.4.0",
   "manifest_version": 1,
-  "description": "29 种规则状态与自定义效果。角色回合、整轮、施加者计时或手动叠层。与大时代先攻联动。",
+  "description": "弱专注蓝光、强专注金光、29 种规则状态与自定义效果。角色回合、整轮、施加者计时或手动叠层。与大时代先攻联动。",
   "icon": "https://kexinzhanga.github.io/dashidai-status/status.svg",
   "background_url": "https://kexinzhanga.github.io/dashidai-status/background.html",
   "action": {
